@@ -1,0 +1,1 @@
+User Guide Bullets to show the users how to work the front end of the site.
